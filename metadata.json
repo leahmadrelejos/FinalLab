@@ -1,0 +1,6 @@
+{
+  "name": "CivicDeck — Parking Reservation System",
+  "description": "View live parking space availability, reserve bays across facility levels, and manage operations with driver and admin portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
